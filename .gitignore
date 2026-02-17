@@ -1,0 +1,13 @@
+# Communication directories
+dual-agent-comm-*/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.swp
